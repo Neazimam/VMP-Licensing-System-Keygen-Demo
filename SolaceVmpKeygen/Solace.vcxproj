@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\loader\app.cpp" />
+    <ClInclude Include="src\loader\app_config.h" />
+    <ClInclude Include="src\loader\mainui.h" />
+    <ClInclude Include="src\loader\login_ui.h" />
+    <ClCompile Include="src\loader\mainui.cpp" />
+
+
+    <ClCompile Include="src\loader\asset_io.cpp" />
+    <ClCompile Include="src\loader\auth_gate.cpp" />
+    <ClCompile Include="src\loader\auth_service.cpp" />
+    <ClCompile Include="src\loader\avatars.cpp" />
+    <ClCompile Include="src\loader\chrome.cpp" />
+    <ClCompile Include="src\loader\d3d11_renderer.cpp" />
+    <ClCompile Include="src\loader\desktop_app.cpp" />
+    <ClCompile Include="src\loader\diagnostics.cpp" />
+    <ClCompile Include="src\loader\dx11_helpers.cpp" />
+    <ClCompile Include="src\loader\environment.cpp" />
+    <ClCompile Include="src\loader\geist_data.cpp">
+      <AdditionalOptions>/utf-8 /Zm2000 /bigobj %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="src\loader\images.cpp" />
+    <ClCompile Include="src\loader\keyauth_client.cpp" />
+    <ClCompile Include="src\loader\session.cpp" />
+    <ClCompile Include="src\loader\snapshot.cpp" />
+    <ClCompile Include="src\loader\win32_window.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\ui\controls\caret.cpp" />
+    <ClCompile Include="src\ui\controls\form_controls.cpp" />
+    <ClCompile Include="src\ui\foundation\icons.cpp" />
+    <ClCompile Include="src\ui\foundation\motion\motion.cpp" />
+    <ClCompile Include="src\ui\foundation\primitives.cpp" />
+    <ClCompile Include="src\ui\foundation\rounded_panel.cpp" />
+    <ClCompile Include="src\ui\foundation\runtime.cpp" />
+    <ClCompile Include="src\ui\foundation\svg.cpp" />
+    <ClCompile Include="src\ui\foundation\theme.cpp" />
+    <ClCompile Include="src\ui\foundation\typography\font_cache.cpp" />
+    <ClCompile Include="src\ui\foundation\typography\kerning.cpp" />
+    <ClCompile Include="thirdparty\keyauth\crypto\sha256.c">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\keyauth\crypto\hmac_sha256.c">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_draw.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_tables.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_widgets.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_dx11.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_win32.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\misc\freetype\imgui_freetype.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\loader\app.h" />
+    <ClInclude Include="src\loader\asset_io.h" />
+    <ClInclude Include="src\loader\auth_gate.h" />
+    <ClInclude Include="src\loader\auth_service.h" />
+    <ClInclude Include="src\loader\avatars.h" />
+    <ClInclude Include="src\loader\brand.h" />
+    <ClInclude Include="src\loader\chrome.h" />
+    <ClInclude Include="src\loader\d3d11_renderer.h" />
+    <ClInclude Include="src\loader\desktop_app.h" />
+    <ClInclude Include="src\loader\diagnostics.h" />
+    <ClInclude Include="src\loader\dx11_helpers.h" />
+    <ClInclude Include="src\loader\environment.h" />
+    <ClInclude Include="src\loader\geist_data.h" />
+    <ClInclude Include="src\loader\http.h" />
+    <ClInclude Include="src\loader\images.h" />
+    <ClInclude Include="src\loader\keyauth_client.h" />
+    <ClInclude Include="src\loader\product_info.h" />
+    <ClInclude Include="src\loader\session_store.h" />
+    <ClInclude Include="src\loader\snapshot.h" />
+    <ClInclude Include="src\loader\updater.h" />
+    <ClInclude Include="src\loader\win32_window.h" />
+    <ClInclude Include="src\ui\controls\caret.h" />
+    <ClInclude Include="src\ui\controls\form_controls.h" />
+    <ClInclude Include="src\ui\foundation\icons.h" />
+    <ClInclude Include="src\ui\foundation\motion\motion.h" />
+    <ClInclude Include="src\ui\foundation\primitives.h" />
+    <ClInclude Include="src\ui\foundation\rounded_panel.h" />
+    <ClInclude Include="src\ui\foundation\runtime.h" />
+    <ClInclude Include="src\ui\foundation\svg.h" />
+    <ClInclude Include="src\ui\foundation\theme.h" />
+    <ClInclude Include="src\ui\foundation\typography\font_cache.h" />
+    <ClInclude Include="src\ui\foundation\typography\kerning.h" />
+    <ClInclude Include="thirdparty\keyauth\auth.hpp" />
+    <ClInclude Include="thirdparty\keyauth\json.hpp" />
+    <ClInclude Include="thirdparty\keyauth\skStr.h" />
+    <ClInclude Include="thirdparty\keyauth\utils.hpp" />
+    <ClInclude Include="thirdparty\keyauth\crypto\hmac_sha256.h" />
+    <ClInclude Include="thirdparty\keyauth\crypto\sha256.h" />
+    <ClInclude Include="resource.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Solace.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="assets\app\solace.ico" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{7D4A1C55-2B93-4A0E-9C41-6F5E1D2A88B1}</ProjectGuid>
+    <RootNamespace>Solace</RootNamespace>
+    <TargetName>VMP Keygen</TargetName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <ProjectName>VMP Keygen</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Label="SolaceCurl">
+    <SolaceCurlHeader>$(ProjectDir)thirdparty\curl\include\curl\curl.h</SolaceCurlHeader>
+    <SolaceHasCurl Condition="Exists('$(SolaceCurlHeader)')">true</SolaceHasCurl>
+    <SolaceHasCurl Condition="!Exists('$(SolaceCurlHeader)')">false</SolaceHasCurl>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(ProjectDir)$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)$(Configuration)\obj\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(ProjectDir)$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)$(Configuration)\obj\$(ProjectName)\</IntDir>
+    <IncludePath>$(ProjectDir)..\Dependencies\KeyGen\Include;$(ProjectDir)thirdparty\imgui;$(ProjectDir)thirdparty\freetype\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectDir)..\Dependencies\KeyGen\Lib\x64;$(ProjectDir)thirdparty\freetype\win64;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Label="Vcpkg" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <VcpkgUseStatic>true</VcpkgUseStatic>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <ObjectFileName>$(IntDir)%(RelativeDir)</ObjectFileName>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <Optimization>Disabled</Optimization>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\Dependencies\KeyGen\Include;$(ProjectDir)src;$(ProjectDir);$(ProjectDir)thirdparty\keyauth;$(ProjectDir)thirdparty\keyauth\crypto;$(ProjectDir)thirdparty\curl\include;$(ProjectDir)thirdparty\imgui;$(ProjectDir)thirdparty\imgui\backends;$(ProjectDir)thirdparty\imgui\misc\freetype;$(ProjectDir)thirdparty\freetype\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>CURL_STATICLIB;IMGUI_DEFINE_MATH_OPERATORS;IMGUI_ENABLE_FREETYPE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <DisableSpecificWarnings>5105</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dxgi.lib;freetype.lib;crypt32.lib;rpcrt4.lib;advapi32.lib;ws2_32.lib;wldap32.lib;normaliz.lib;secur32.lib;iphlpapi.lib;KeyGen64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\Dependencies\KeyGen\Lib\x64;$(ProjectDir)thirdparty\freetype\win64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>LIBCMT;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /Y /D "$(ProjectDir)..\Dependencies\KeyGen\Bin\x64\KeyGen64.dll" "$(OutDir)" &gt;nul</Command>
+      <Message>Copying KeyGen64.dll to output</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <ObjectFileName>$(IntDir)%(RelativeDir)</ObjectFileName>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <Optimization>MaxSpeed</Optimization>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <ControlFlowGuard>Guard</ControlFlowGuard>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\Dependencies\KeyGen\Include;$(ProjectDir)src;$(ProjectDir);$(ProjectDir)thirdparty\keyauth;$(ProjectDir)thirdparty\keyauth\crypto;$(ProjectDir)thirdparty\curl\include;$(ProjectDir)thirdparty\imgui;$(ProjectDir)thirdparty\imgui\backends;$(ProjectDir)thirdparty\imgui\misc\freetype;$(ProjectDir)thirdparty\freetype\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>CURL_STATICLIB;IMGUI_DEFINE_MATH_OPERATORS;IMGUI_ENABLE_FREETYPE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/utf-8 /experimental:deterministic "/pathmap:$(ProjectDir)=Solace/" %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <DisableSpecificWarnings>5105</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <ControlFlowGuard>Guard</ControlFlowGuard>
+      <RandomizedBaseAddress>true</RandomizedBaseAddress>
+      <DataExecutionPrevention>true</DataExecutionPrevention>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dxgi.lib;freetype.lib;crypt32.lib;rpcrt4.lib;advapi32.lib;ws2_32.lib;wldap32.lib;normaliz.lib;secur32.lib;iphlpapi.lib;KeyGen64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\Dependencies\KeyGen\Lib\x64;$(ProjectDir)thirdparty\freetype\win64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalOptions>/Brepro /PDBALTPATH:%_PDB% %(AdditionalOptions)</AdditionalOptions>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /Y /D "$(ProjectDir)..\Dependencies\KeyGen\Bin\x64\KeyGen64.dll" "$(OutDir)" &gt;nul</Command>
+      <Message>Copying KeyGen64.dll to output</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64' and '$(SolaceHasCurl)'=='true'">
+    <ClCompile>
+      <PreprocessorDefinitions>SOLACE_ENABLE_LIBCURL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <!-- The official KeyAuth client (thirdparty/keyauth/auth.hpp), implemented
+           in library_x64.lib. Drop your library_x64.lib into
+           thirdparty\keyauth\lib\x64\ — see that folder's README. -->
+      <AdditionalDependencies>libcurl.lib;winhttp.lib;ws2_32.lib;wldap32.lib;normaliz.lib;library_x64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)thirdparty\curl\lib\x64;$(ProjectDir)thirdparty\keyauth\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64' and '$(SolaceHasCurl)'=='true'">
+    <ClCompile>
+      <PreprocessorDefinitions>SOLACE_ENABLE_LIBCURL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <!-- The official KeyAuth client (thirdparty/keyauth/auth.hpp), implemented
+           in library_x64.lib. Drop your library_x64.lib into
+           thirdparty\keyauth\lib\x64\ — see that folder's README. -->
+      <AdditionalDependencies>libcurl.lib;winhttp.lib;ws2_32.lib;wldap32.lib;normaliz.lib;library_x64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)thirdparty\curl\lib\x64;$(ProjectDir)thirdparty\keyauth\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Document Version="2">
+    <Protection InputFileName="Test.exe" Options="458752" VMCodeSectionName=".???" VMComplexity="0">
+        <Procedures />
+    </Protection>
+    <LicenseManager ProductCode="vau7piKNt2Q=" Algorithm="RSA" Bits="3072" PublicExp="AAEAAQ==" PrivateExp="xbih1/ePVZDfTeZUOHg8c3Gik2gM3aF5OiwnRDuy2VuvXkzcs+WlsYGbJwRkq1gmzL0SUzTLjh9B8m4UqIAetZvdWNOQcKXiWAB9QUbsyPSvN507HCcqvGFYUp9q2Gd3ToMk2l6YbmEhMpSaRDZ+ZTiqObjeqBfVLTU40vHsp9yB8L4hVpGfNljwTHVv+0j9fKdtlKNNN0a/PhUyzVyodN6QUPcgczHmOH+lPeVHG60LpXg2toZBAbT0e5ffrzUSYgwqoipw/7mb4XZBqdIn9ObFs1tNEAZVJKsS0nh2DbCs0PM9askHWxt/C2xBqBmfDPL0KOvMvI5suGWrnZNZu/+efhAj72LU4dMHNroMgcMvS0lKZZGiN4srsNkV+HPaEFKJRZqlm0pXOjZyqVSjSwjJvMgl+6THkjUR19hyQyor54MJA1SleKMJ7huOt3yL38HE9DHpYryqwCCeoU+GRaflNohBGz8XiCW/b9bFuoXa2b+4EgTgpvqgJhQ+OhvV" Modulus="2DHRHSXnSru0J/wl3xalMr70aISLJOrBMyLHEBxShe2yazLGhI+aV82njA/aaanKrJi/3H6TFdVU3LdUvOQGXOQ2MgCCaF8JkAfzIDFDg3oBlOPVuLUGE28gI+klpkGCerQcmyj30P1lpdxbSVoK8QRd9VxocTr1ysh87GCT25kBLg5eVewuUPS/jv4k2JXwE1xbKeqkxDMPP037cNiFXnPLxTWhXqeL1b2brV9dxMbhBganvWQpKBoHehNG4mZgWyaSSP305XzMQYieWJHPblfUdMkHLYafJQ4H1N5UkmGUWA8YNsMPSUjuJ28v8gYgaPvj6ZPQVhgObZxpJ0ML7Eip/xthaHIYVuueo+CgYCK+bhHXVQEEexvzgOGF4gy2TPyRYL0MxqtzDi6PK8EriMRKXQ1FvfPokjJE/MrZI2zs0r1M0gxNJK+pCSWKB2X2mIgwZy2zi1EX7bu+iQdRgTORsC3knNDLJka1t+ax3QsxrmUr3TypcKOxA1FY53zp" />
+</Document>

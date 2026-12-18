@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="HwidFetcher/HwidFetcher.vcxproj" Id="6a1d5b0e-3f1e-4a6d-9d1c-1a2b3c4d5e01" />
+  <Project Path="SolaceVmpKeygen/Solace.vcxproj" Id="7d4a1c55-2b93-4a0e-9c41-6f5e1d2a88b1" />
+  <Project Path="Test/Test.vcxproj" Id="6a1d5b0e-3f1e-4a6d-9d1c-1a2b3c4d5e04" />
+</Solution>

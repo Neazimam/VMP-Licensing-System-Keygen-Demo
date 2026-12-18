@@ -1,0 +1,38 @@
+#pragma once
+
+// ---------------------------------------------------------------------------
+// AppConfig - the knobs you are most likely to change.
+//
+// This file is deliberately standalone: it includes nothing, so you can edit it
+// without touching the rest of the project.
+// ---------------------------------------------------------------------------
+
+namespace solace::config
+{
+// ---------------------------------------------------------------------------
+// Licence key
+// ---------------------------------------------------------------------------
+// Put a licence key here and the licence screen is skipped entirely: the key is
+// redeemed on launch, a loading circle is shown while KeyAuth answers, and the
+// main window opens when it succeeds. Leave it empty ("") to show the normal
+// licence screen where the user types a key.
+//
+//   inline constexpr const char* license_key = "XXXX-XXXX-XXXX-XXXX";
+//
+inline constexpr const char* license_key = "";
+
+// ---------------------------------------------------------------------------
+// Main window size, in logical (DPI independent) pixels.
+// ---------------------------------------------------------------------------
+inline constexpr float main_window_width = 300.f;
+inline constexpr float main_window_height = 185.f;
+
+// ---------------------------------------------------------------------------
+// Licence screen size. The height adapts to the message, so only the width is
+// fixed here.
+// ---------------------------------------------------------------------------
+inline constexpr float licence_window_width = 400.f;
+
+// Corner rounding of both windows, in logical pixels.
+inline constexpr float window_rounding = 16.f;
+} // namespace solace::config

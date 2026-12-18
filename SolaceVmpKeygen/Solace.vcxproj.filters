@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{CFE5203E-CB38-498C-B46F-83344A3EA2BE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Loader">
+      <UniqueIdentifier>{41BA5F80-6C20-4E02-ACF3-298612E75EE7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ui">
+      <UniqueIdentifier>{C0B39A5B-937C-411E-BEC1-6EA3A0D854C8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ui\Foundation">
+      <UniqueIdentifier>{65FC6D80-C817-48A6-9C1D-B5F80BFB581C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ui\Foundation\Motion">
+      <UniqueIdentifier>{B4AA3342-8C22-43F2-A4BD-D9A1134BE17F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ui\Foundation\Typography">
+      <UniqueIdentifier>{017F4342-1EC1-4EDC-B588-362C937585F9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ui\Controls">
+      <UniqueIdentifier>{92A29EE7-E645-42D3-9AE5-15E91259EEBA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vendor">
+      <UniqueIdentifier>{EEB72DC4-23AF-408A-A0E2-A03EA442EBAE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vendor\ImGui">
+      <UniqueIdentifier>{EBD31865-FD33-43CD-89B7-A12E15E7F7C9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vendor\Backends">
+      <UniqueIdentifier>{7117D734-0BA4-47EE-9B58-C7BA0FEB98E4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vendor\KeyAuth">
+      <UniqueIdentifier>{3A6D9E21-4C58-4B77-A0F1-8E2B6C4D5A19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{043573E0-87B9-455A-8F3C-D38D8031ED05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Crypto">
+      <UniqueIdentifier>{A1B2C3D4-1234-5678-9ABC-DEF012345678}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\loader\app.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\mainui.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+<ClCompile Include="src\loader\asset_io.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\auth_gate.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\auth_service.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\avatars.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\chrome.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\d3d11_renderer.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\desktop_app.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\diagnostics.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\dx11_helpers.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\environment.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\geist_data.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\images.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\keyauth_client.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\session.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\snapshot.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\loader\win32_window.cpp">
+      <Filter>Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\controls\caret.cpp">
+      <Filter>Ui\Controls</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\controls\form_controls.cpp">
+      <Filter>Ui\Controls</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\foundation\icons.cpp">
+      <Filter>Ui\Foundation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\foundation\motion\motion.cpp">
+      <Filter>Ui\Foundation\Motion</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\foundation\primitives.cpp">
+      <Filter>Ui\Foundation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\foundation\rounded_panel.cpp">
+      <Filter>Ui\Foundation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\foundation\runtime.cpp">
+      <Filter>Ui\Foundation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\foundation\svg.cpp">
+      <Filter>Ui\Foundation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\foundation\theme.cpp">
+      <Filter>Ui\Foundation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\foundation\typography\font_cache.cpp">
+      <Filter>Ui\Foundation\Typography</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\foundation\typography\kerning.cpp">
+      <Filter>Ui\Foundation\Typography</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\keyauth\crypto\sha256.c">
+      <Filter>Vendor\KeyAuth</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\keyauth\crypto\hmac_sha256.c">
+      <Filter>Vendor\KeyAuth</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_draw.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_tables.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_widgets.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\misc\freetype\imgui_freetype.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_dx11.cpp">
+      <Filter>Vendor\Backends</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_win32.cpp">
+      <Filter>Vendor\Backends</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\loader\app.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\app_config.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\mainui.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+<ClInclude Include="src\loader\asset_io.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\auth_gate.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\auth_service.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\avatars.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\brand.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\chrome.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\d3d11_renderer.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\desktop_app.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\diagnostics.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\dx11_helpers.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\environment.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\geist_data.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\http.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\images.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\keyauth_client.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\product_info.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\session_store.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\snapshot.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\updater.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\loader\win32_window.h">
+      <Filter>Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\controls\caret.h">
+      <Filter>Ui\Controls</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\controls\form_controls.h">
+      <Filter>Ui\Controls</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\foundation\icons.h">
+      <Filter>Ui\Foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\foundation\motion\motion.h">
+      <Filter>Ui\Foundation\Motion</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\foundation\primitives.h">
+      <Filter>Ui\Foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\foundation\rounded_panel.h">
+      <Filter>Ui\Foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\foundation\runtime.h">
+      <Filter>Ui\Foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\foundation\svg.h">
+      <Filter>Ui\Foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\foundation\theme.h">
+      <Filter>Ui\Foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\foundation\typography\font_cache.h">
+      <Filter>Ui\Foundation\Typography</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\foundation\typography\kerning.h">
+      <Filter>Ui\Foundation\Typography</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\keyauth\auth.hpp">
+      <Filter>Vendor\KeyAuth</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\keyauth\json.hpp">
+      <Filter>Vendor\KeyAuth</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\keyauth\skStr.h">
+      <Filter>Vendor\KeyAuth</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\keyauth\utils.hpp">
+      <Filter>Vendor\KeyAuth</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\keyauth\crypto\sha256.h">
+      <Filter>Vendor\KeyAuth</Filter>
+    </ClInclude>
+    <ClInclude Include="thirdparty\keyauth\crypto\hmac_sha256.h">
+      <Filter>Vendor\KeyAuth</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="src\loader\login_ui.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Solace.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="assets\app\solace.ico">
+      <Filter>Resources</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

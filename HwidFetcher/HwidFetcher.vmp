@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Document Version="2">
+    <Protection InputFileName="HwidFetcher.exe" Options="458752" VMCodeSectionName=".???" VMComplexity="0">
+        <Procedures />
+    </Protection>
+</Document>
